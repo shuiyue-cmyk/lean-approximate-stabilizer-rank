@@ -1,3 +1,5 @@
+> **This repository is archived.** [Paper 01 and its Lean proofs](https://github.com/shuiyue-cmyk/arithmetic-tensor-geometry/tree/main/papers/01-approximate-stabilizer-rank) are maintained in [Studies in Arithmetic Tensor Geometry](https://github.com/shuiyue-cmyk/arithmetic-tensor-geometry). Please use the collection for citations, updates and issues.
+
 # Stretched-Exponential Lower Bounds on Approximate Stabilizer Rank at Decaying Error Tolerance
 
 **Gemini 4 Neon** · **ChatGPT 6.3 Astra** · **ZOU Yufeng**
